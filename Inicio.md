@@ -1,9 +1,10 @@
-# ¡Bienvenido al Wiki de EmuELEC!
-### Estamos en el proceso de crear/actualizar este Wiki, ¡tennos paciencia! 
+# Wiki de EmuELEC Amlogic-no
 
-Eres más que bienvenido a editar/agregar al Wiki, pero POR FAVOR NO BORRES ninguna página o barra lateral sin preguntar si es necesario, también no bases el WIKI en tus problemas individuales, si es una edición relacionada con un problema, asegúrate de que es un problema real que afecta a EmuELEC en general y no es algo que solo sucede en tu equipo.
+[English](Home) | [Português (Brasil)](Início-PT-BR) | **Español**
 
-Mientras tanto. 
+Esta es la wiki de [EmuELEC-amlogic-no](https://github.com/josemarprete/EmuELEC-amlogic-no), un **fork no oficial** de [EmuELEC](https://github.com/EmuELEC/EmuELEC). No está afiliado al equipo de EmuELEC ni tiene su soporte. Por favor, no les pidas ayuda sobre este fork.
+
+Las páginas en español vienen de la [wiki oficial](https://github.com/EmuELEC/EmuELEC/wiki), y todo el crédito es de sus autores. Para instalar este fork, sigue [How to install](How-to-Install) (en inglés).
 
 # ¿Necesitas ayuda? 
 
@@ -28,8 +29,8 @@ Otros paths/logs que podrían estar presentes
 
 Después de eso, puedes publicar el URL y explicar tu problema, sin los logs no podremos responder ninguna solicitud de ayuda, recibimos demasiadas y es difícil concentrarnos en todas sin la información requerida; si no puedes tomarte el tiempo de hacer esto, no nos tomaremos el tiempo de ayudarte, así de simple.
 
-Siempre estamos disponibles en discord (https://discord.gg/cbgtJTu), pero por favor toma en cuenta, el equipo de EmuELEC es muy pequeño, así que no esperes atención personalizada.
+Puedes pedir ayuda en [Discord](https://discord.com/invite/nUYf23cEZx).
 
-## ¿Como instalar? [¡aquí!](https://github.com/EmuELEC/EmuELEC/wiki/Instalación-y-Actualizaciones)
+## ¿Como instalar? [¡aquí!](https://github.com/josemarprete/EmuELEC-amlogic-no/wiki/Instalación-y-Actualizaciones)
 ## ¿Como conectarse por WiFi? [¡aquí!](¿Como-conectarse-por-WiFi%3F)
 ## ¡Preguntas Comunes [aquí](Preguntas-comunes)!

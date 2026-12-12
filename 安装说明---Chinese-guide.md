@@ -1,3 +1,5 @@
+> **非官方分支：** 本页来自 EmuELEC 官方 wiki，介绍的是官方镜像。本分支的镜像在 [releases](https://github.com/josemarprete/EmuELEC-amlogic-no/releases)，请按照 [How to install](How-to-Install)（英文）安装。
+
 EmuELEC 仅支持以下使用Amlogic芯片的设备： S905, S912, S905x2, S905x3, S922x, A311D.
 
 初次安装步骤：

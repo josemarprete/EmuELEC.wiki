@@ -1,4 +1,4 @@
-Esta es una traducción, de la pequeña guía que compartió el usuario **M1L05**, en el discord de EmuELEC. Puede tener errores de traducción, por lo que se recomienda la guia original, que la puedes encontrar [AQUI](https://github.com/EmuELEC/EmuELEC/wiki/Filter-MAME-roms)
+Esta es una traducción, de la pequeña guía que compartió el usuario **M1L05**, en el discord de EmuELEC. Puede tener errores de traducción, por lo que se recomienda la guia original, que la puedes encontrar [AQUI](https://github.com/josemarprete/EmuELEC-amlogic-no/wiki/Filter-MAME-roms)
 
 ## Como filtrar las ROMS de MAME y eliminar las que no funcionan.
 

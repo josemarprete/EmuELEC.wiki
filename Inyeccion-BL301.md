@@ -79,7 +79,7 @@ Please reboot device now and enjoy the new CoreELEC wake-up features!
 ```
 sync && reboot
 ```
-5. Ya con esto habremos terminado de instalar el blob301, con esto ya solo nos faltaría mapear la tecla para encender el dispositivo. ([Aquí tienes la guía](https://github.com/EmuELEC/EmuELEC/wiki/Inyeccion-BL301#como-mapeo-el-encendido))
+5. Ya con esto habremos terminado de instalar el blob301, con esto ya solo nos faltaría mapear la tecla para encender el dispositivo. ([Aquí tienes la guía](https://github.com/josemarprete/EmuELEC-amlogic-no/wiki/Inyeccion-BL301#como-mapeo-el-encendido))
 
 ## ¿Como puedo comprobar que se ha instalado correctamente?
 Simplemente ejecutando la herramienta de nuevo. Esta comprobara si el blob301 que tiene el dispositivo concuerda con el del script. Indícanos que no hace falta instalarlo y saliendose de la herramienta, si se ha instalado correctamente.

@@ -6,7 +6,7 @@ If you use a dongle, do not use it on a USB 3.0 port, or use a hub or OTG port (
 # Automatic Mode
 Before booting your device, turn on and set your controller to "pairing" mode, boot your device and let it finish, It can take up to 90 seconds to pair the controller make sure you give it enough time! if everything worked out your controller should be paired, connected and ready to setup. If your controller does not last long in "pairing" mode, try doing it mid boot (when the EmuELEC logo shows up).  
 
-Note that this most likely won't work for PS3 controllers, read this: https://github.com/EmuELEC/EmuELEC/wiki/Bluetooth#notes--ps3-controllers
+Note that this most likely won't work for PS3 controllers, read this: https://github.com/josemarprete/EmuELEC-amlogic-no/wiki/Bluetooth#notes--ps3-controllers
 
 # Using another controller
 Open the ES main menu go into the "Controller Settings" put your controller in "pairing" mode and select "Pair a Bluetooth controller" it should pair up. Note that you need to have a wired game-pad or keyboard to be able to select the menu.
@@ -15,7 +15,7 @@ On next reboot, you just have to power on your controller, preferably a few seco
 
 ## Manual Bluetooth pairing (notes by binhex)
 
-1. SSH to EmuELEC host (use putty if using Windows), default credentials for EmuELEC is root/emuelec (https://github.com/EmuELEC/EmuELEC/wiki/How-to-SSH-into-EmuELEC)
+1. SSH to EmuELEC host (use putty if using Windows), default credentials for EmuELEC is root/emuelec (https://github.com/josemarprete/EmuELEC-amlogic-no/wiki/How-to-SSH-into-EmuELEC)
 2. Issue command 'bluetoothctl' this will change your command prompt to '[bluetooth]#' to denote you are in bluetoothctl mode.
 3. Issue the following commands in this prompt:-
 ```

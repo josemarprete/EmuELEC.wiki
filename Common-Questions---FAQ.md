@@ -4,13 +4,13 @@
 A: Read [Supported Devices](Supported-Devices)
 
 ## So how do I install it? 
-A: Read the small guide [here](https://github.com/EmuELEC/EmuELEC/wiki/How-to-Install)
+A: Read the small guide [here](https://github.com/josemarprete/EmuELEC-amlogic-no/wiki/How-to-Install)
 
 ## How to use roms on an external usb device? 
-A: [Here!](https://github.com/EmuELEC/EmuELEC/wiki/ROMS-on-USB-media)
+A: [Here!](https://github.com/josemarprete/EmuELEC-amlogic-no/wiki/ROMS-on-external-USB-media)
 
 ## What are the supported emulators/platforms? 
-A: [Here!](https://github.com/EmuELEC/EmuELEC/wiki/Supported-Platforms-And--Correct-Rom-Path) but please do respect the rompath name or your roms will not show up.
+A: [Here!](https://github.com/josemarprete/EmuELEC-amlogic-no/wiki/Supported-Platforms-And--Correct-Rom-Path) but please do respect the rompath name or your roms will not show up.
 
 ## Why doesn't game X work?
 A: There may be several reasons.
@@ -41,7 +41,7 @@ Another option is:
 On the SD in the root of the EmuELEC partition create a file named `EE_VIDEO_MODE` (no extension) and inside of it you can add your resolution, example for a CRT TV: `576cvbs` or `480cvbs`, but usually its `1080p60hz`, save the file and reboot your system, it should boot on the specified parameters.
 
 ## How to Scrape Roms
-A: Answer is [here!](https://github.com/EmuELEC/EmuELEC/wiki/How-to-Scrape-Roms)
+A: Answer is [here!](https://github.com/josemarprete/EmuELEC-amlogic-no/wiki/How-to-Scrape-Roms)
 
 ## How to Add Local Videos And Images to the roms?
 A: Images and video snaps should be located at rom system folder, same name as rom file and "-image" for images, "-video" for videos, so lets take snes as example.
@@ -55,15 +55,15 @@ Easy isnt it?
 Dont forget to enable local art from the Ui Settings and restart the emuelec after so it will load it.
 
 ## How to play OpenBOR?
-A: Answer is [here!](https://github.com/EmuELEC/EmuELEC/wiki/OpenBOR)
+A: Answer is [here!](https://github.com/josemarprete/EmuELEC-amlogic-no/wiki/OpenBOR)
 
 ## Bluetooth ?
-A: Answer is [here!](https://github.com/EmuELEC/EmuELEC/wiki/Bluetooth)
+A: Answer is [here!](https://github.com/josemarprete/EmuELEC-amlogic-no/wiki/Bluetooth)
 
 ## I have a PS3 Gamepad and it does not work, how can I make it work? 
 A: Read this small guide on [using PS3 gamepads](Using-PS3-Gamepads) on EmuELEC
 
-## I have followed the [ROMS on USB media](ROMS-on-USB-media) instructions, but my games still don't show up, how come? 
+## I have followed the [ROMS on USB media](ROMS-on-external-USB-media) instructions, but my games still don't show up, how come? 
 A: Some SD cards are really fast to boot and the system does not have enough time to mount the external drive, just restart emulationstation from the quit menu and if you have the correct paths the roms should now appear. 
 
 ## How to play background music?
@@ -71,7 +71,7 @@ A: Background music: .mp3 or .ogg files should go into /storage/roms/BGM after t
 
 ## How to SSH into my device?
 The device needs to be connected to your router with your computer that you want to remote in with, see more here:
-[How to SSH into Emuelec](https://github.com/EmuELEC/EmuELEC/wiki/How-to-SSH-into-EmuELEC)
+[How to SSH into Emuelec](https://github.com/josemarprete/EmuELEC-amlogic-no/wiki/How-to-SSH-into-EmuELEC)
 
 ## What is the SSH Password? 
 A: SSH user is `root`  and the  SSH password is `emuelec`. You can also use software like Winscp to send ROMS to your device.
@@ -91,4 +91,4 @@ echo 1 > /sys/module/am_vecm/parameters/sdr_mode
 reboot and HDR should be disabled, if it still doesn't work try changing 0,1 or 2 until you find the combination that works for your TV.
 
 ## What version works with my OGA clone (RK2020, RGB10, RG351P, ZPG Pro, etc)?
-As mentioned [here](https://github.com/EmuELEC/EmuELEC/wiki/Supported-Devices). **We do not offer any kind of support for these devices.** EmuELEC has nothing to do with any of them, given that they intentionally break open source licenses and copyright laws, there is no official image for those devices and there will not be one in the future, you need to ask the manufacturer for support.
+As mentioned [here](https://github.com/josemarprete/EmuELEC-amlogic-no/wiki/Supported-Devices). **We do not offer any kind of support for these devices.** EmuELEC has nothing to do with any of them, given that they intentionally break open source licenses and copyright laws, there is no official image for those devices and there will not be one in the future, you need to ask the manufacturer for support.

@@ -1,4 +1,4 @@
-Guía basada en la del usuario Chuck Smith (https://github.com/EmuELEC/EmuELEC/wiki/PICO-8-Setup-Guide)
+Guía basada en la del usuario Chuck Smith (https://github.com/josemarprete/EmuELEC-amlogic-no/wiki/PICO-8-Setup-Guide)
 
 
 # Instrucciones:

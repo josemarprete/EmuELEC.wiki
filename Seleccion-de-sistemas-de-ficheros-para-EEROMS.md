@@ -1,3 +1,5 @@
+> **Fork no oficial:** en este fork el formato predeterminado de `EEROMS` es `exfat`, no `fat32`. Para usar FAT32, escribe `vfat` en `ee_fstype`.
+
 Desde la versión 4.2 de EmuELEC se implemento una nueva opción, que nos permite elegir entre 4 sistemas de ficheros para la partición de EEROMS: `fat32`(predeterminado),`ntfs` `ext4` y `extfat`. Eso si, el formato de esta partición la tendremos que definir antes del primer arranque del sistema. Para ello, tenemos que crear un fichero en la raíz de la SD o pendrive llamado `ee-fstype`(Sin ninguna extensión). Si el fichero no existe, por defecto la partición `EEROMS` se formateara en `fat32`. Pero si existe y tiene escrito `ntfs`, `ext4` o `extfat`, la partición se formateara en ese formato que hayamos escrito.
 
 ## Aclaraciones y recomendaciones:

@@ -9,6 +9,6 @@ EmuELEC includes pre-configured profile for the PS3 gamepad, but you need to do 
 NOTE - If you did not do it at the beginning of ES launching or it did not work the first time, go to START >> Controller and Bluetooth Settings >> Pair Bluetooth Pads Automatically, then repeat the above from step 2 onwards.
 
 If it still does not work see:
-https://github.com/EmuELEC/EmuELEC/wiki/Bluetooth#manual-bluetooth-pairing-notes-by-binhex
+https://github.com/josemarprete/EmuELEC-amlogic-no/wiki/Bluetooth#manual-bluetooth-pairing-notes-by-binhex
 
 

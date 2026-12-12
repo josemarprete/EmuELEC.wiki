@@ -1,4 +1,4 @@
-**Agradecimientos al usuario Sylvia Van Os, ya que este tutorial [se basara en el suyo.](https://github.com/EmuELEC/EmuELEC/wiki/OpenTyrian)**
+**Agradecimientos al usuario Sylvia Van Os, ya que este tutorial [se basara en el suyo.](https://github.com/josemarprete/EmuELEC-amlogic-no/wiki/OpenTyrian)**
 
 Para hacer funcionar OpenTyrian en EmuELEC, tenemos que seguir una serie de pasos:
 1. Nos vamos a la siguiente pagina https://github.com/opentyrian/opentyrian/wiki/Downloads#other

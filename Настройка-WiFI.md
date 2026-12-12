@@ -7,4 +7,4 @@
 
 ***
 
-English https://github.com/shantigilbert/EmuELEC/wiki/WiFI-Ethernet:-Connecting-to-the-internet-local-network
+English https://github.com/josemarprete/EmuELEC-amlogic-no/wiki/WiFI

@@ -182,7 +182,7 @@ All the preinstalled ports have been removed with EmuELEC 4.8.
 Ports were taking a lof of space on the system partition and added a lot to the main build time, with PortMaster now fully mature and working extremly well, we decide to use it instead, all the ports we had preinstalled are available in PortMaster.
 
 However one thing keep in mind is that all ports from PortMaster are intended for handheld devices, so EmuELEC on SBC's is not officially supported, but here is a list of ports that are running on a s905x2 SBC and have been installed directly from PortMaster:
-https://github.com/EmuELEC/EmuELEC/wiki/List-of-Ports-running-on-EmuElec-(work-in-progress)
+https://github.com/josemarprete/EmuELEC-amlogic-no/wiki/List-of-Ports-running-on-EmuElec-(work-in-progress)
 
 Just remember to follow their instructions. Check https://portmaster.games/ as some games require special steps.
 

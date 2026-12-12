@@ -1,4 +1,4 @@
-Esta guía esta basada en la del usuario **MistPhoenix**, que nos explica como usar los Wiimotes (o los mandos de la Wii) como una pistola de luz o LightGun en EmuELEC: https://github.com/EmuELEC/EmuELEC/wiki/Wiimote-Lightgun-Guide 
+Esta guía esta basada en la del usuario **MistPhoenix**, que nos explica como usar los Wiimotes (o los mandos de la Wii) como una pistola de luz o LightGun en EmuELEC: https://github.com/josemarprete/EmuELEC-amlogic-no/wiki/Wiimote-Lightgun-Guide 
 
 **Aviso:** Al ser una guía traducida puede haber algún fallo en la traducción. Por lo que si entiende Ingles con soltura, le recomendamos que se lea la guía original.
 

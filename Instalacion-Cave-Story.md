@@ -1,4 +1,4 @@
-**Agradecimientos al usuario Sylvia Van Os, ya que este tutorial [se basara en el suyo.](https://github.com/EmuELEC/EmuELEC/wiki/Cave-Story)**
+**Agradecimientos al usuario Sylvia Van Os, ya que este tutorial [se basara en el suyo.](https://github.com/josemarprete/EmuELEC-amlogic-no/wiki/Cave-Story)**
 
 Es posible, que haya notado, que esta disponible el juego "Cave Story" en la sección "Ports" de EmulationStation, pero que no es funcional. El motivo de que no lo sea, es que Cave Story es un juego gratuito que por derechos de autor no puede venir pre-instalado en EmuELEC.
 

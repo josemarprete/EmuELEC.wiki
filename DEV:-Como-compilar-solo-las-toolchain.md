@@ -1,4 +1,4 @@
-**Guía original**: https://github.com/EmuELEC/EmuELEC/wiki/DEV:-How-to-compile-toolchain-only
+**Guía original**: https://github.com/josemarprete/EmuELEC-amlogic-no/wiki/DEV:-How-to-compile-toolchain-only
 
 **Aviso:** Se recomienda que si te defiendes con el ingles, sigas la guía original.
 

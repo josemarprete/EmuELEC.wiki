@@ -1,5 +1,5 @@
 # ¿Que es EmuELEC versión Addon?
-Es una versión para instalarla como si fuera un Addon en CoreELEC. **Y NO, este ADDON no funciona en KODI de Android, ni de Windows y etc. Solo funciona en CoreELEC.** Esta versión tiene ciertas limitaciones comparada con la versión Standolone de EmuELEC. Estas limitaciones, la podemos ver aquí: https://github.com/EmuELEC/EmuELEC/wiki/Diferencias-de-EmuELEC-Addon-VS-Standalone
+Es una versión para instalarla como si fuera un Addon en CoreELEC. **Y NO, este ADDON no funciona en KODI de Android, ni de Windows y etc. Solo funciona en CoreELEC.** Esta versión tiene ciertas limitaciones comparada con la versión Standolone de EmuELEC. Estas limitaciones, la podemos ver aquí: https://github.com/josemarprete/EmuELEC-amlogic-no/wiki/Diferencias-de-EmuELEC-Addon-VS-Standalone
 
 
 # ¿Como lo instalo en CoreELEC?
@@ -24,7 +24,7 @@ Este es el método mas sencillo de los dos, al no tener que depender de ningún 
 
 # Problemas Comunes:
 ## ERROR "WE CAN'T FIN ANY SYSTEMS"
-Este error, suele ocurrir porque no has pasados los juegos al directorio correspondiente. Hay dos formas para jugar a tus juegos, metiendolos internamente al directorio /storage/roms o mediante un dispositivo externo como esta explicado aqui: https://github.com/EmuELEC/EmuELEC/wiki/Roms-en-Dispositivos-USB
+Este error, suele ocurrir porque no has pasados los juegos al directorio correspondiente. Hay dos formas para jugar a tus juegos, metiendolos internamente al directorio /storage/roms o mediante un dispositivo externo como esta explicado aqui: https://github.com/josemarprete/EmuELEC-amlogic-no/wiki/Roms-en-Dispositivos-USB
 
 ## No puedo acceder a "/storage/roms"
 Esto puede ser, porque el directorio real no se ha creado correctamente y por ello el acceso directo, no funciona. Para solventarlo, nos conectamos mediante ssh al tvbox y escribimos lo siguiente. (Varia si usamos la version normal o la NG).

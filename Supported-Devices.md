@@ -1,49 +1,44 @@
-Almost any Amlogic S905x, S905x2, S905x3, S922x/A311D and variants, these include:
+# Supported devices
 
-S905x/etc
-* Many Android TV boxes with s905x, etc
-* [Hardkernel Odroid C2](https://www.hardkernel.com/shop/odroid-c2/)
-* [Libre Computer Le Potato](https://libre.computer/products/boards/aml-s905x-cc/)
+## TV boxes
+The `Generic` image is for boxes with these chips: **S905X2, S905Y2, S905X3, S905X4, S905Y4, S905W2, S922X and S928X**.
 
-S905x2, S905x3, S922x/A311D
-* [Hardkernel Odroid N2](https://www.hardkernel.com/shop/odroid-n2-with-2gbyte-ram/) (2GB CE edition/4gb also work)
-* [Khadas VIM3](https://www.khadas.com/shop-vim3)
-* [Beelink Gt-King](http://www.bee-link.com/portal.php?mod=view&aid=129) / [Gt-King Pro](http://www.bee-link.com/portal.php?mod=view&aid=132)
-* [Beelink GS-King X](http://www.bee-link.com/portal.php?mod=view&aid=139)
-* [Beelink GT1 Mini2](http://www.bee-link.com/portal.php?mod=view&aid=123) (S905x3)
-* [Hardkernel Odroid C4](https://www.hardkernel.com/shop/odroid-c4/) (S905x3)
-* Other TV boxes with S905x2, S905x3 and S922x/A311D chips
+It was tested on:
 
-Rockchip
-* [Odroid-GO Advance](https://www.hardkernel.com/shop/odroid-go-advance/) (v1.0 and V1.1 BE)
-* [Odroid-GO Super](https://www.hardkernel.com/shop/odroid-go-super/) 
-* GameForce - Chi
+| Chip | Box |
+| --- | --- |
+| S905Y4 | Tanix KP1, Izy Play 4K, Hako Pro |
+| S905W2 | Aquário STV 3000 Plus |
+| S905X2 | Super Console X2 Pro, Mecool KM9 |
+| S905X3 | T95 Max Plus, H96 Max X3, Vontar X3 |
+| S905X4 | Tanix X4 |
+| S922X | Beelink GT King |
+| S928X | H96 Max M12 (`s5_s928x_ugoos_sk1_8g.dtb`) |
 
-Although you may run into a few variants/boxes where it does not work.  
+Other boxes with these chips should work too. You may need to try more than one device tree file.
 
-# ABOUT CHEAP DEVICES:  
-Recently the market has been flooded with cloned/generic TV boxes that use known names like X88, H96, X96, S96, T95, with sub-models like king/Mini/Pro/Max/Max+/Pro+. These devices use many different internals, some of them even have [fake RAM](https://discourse.coreelec.org/t/x88-pro-x3-with-fake-4gb-ram/15921) or storage, your device will most likely boot to EmuELEC with the correct DTB (correct meaning the REAL RAM value) but some may only boot from USB and not SD, you may need to ask the seller to give you an updated firmware that has support for SD booting but please don't ask here for compatible firmware, we do not know where to get it. And some of them are not even using Amlogic SOC and some of them are not compatible with EmuELEC at all. If your device does boot into EmuELEC, note that you will most likely run into some problems, from WiFi/Ethernet not working, to the device not booting at all, so buyer beware.  
+## Boards
+These images come from the same build but have not been tested:
 
-Also keep in mind some devices have a locked boot-loader (like MeCool and MiBox) unless you find a way to unlock it, these will not work with EmuELEC.
+| Image | Board |
+| --- | --- |
+| `Khadas_VIM1S` | Khadas VIM1S |
+| `Khadas_VIM4` | Khadas VIM4 |
+| `Odroid_C4` | Odroid C4 |
+| `Odroid_N2` | Odroid N2 / N2+ |
+| `Radxa_Zero` | Radxa Zero |
+| `Radxa_Zero2` | Radxa Zero 2 |
+| `Alta` | Libre Computer Alta |
+| `Solitude` | Libre Computer Solitude |
 
-Please note:
-s905 (no x, no letter at the end) is outdated and no longer works. 
-Support for S912 has been removed as of v4.0 this includes Pandora arcades (The ones that use S912), you can still use v3.9 for those.
+## Not supported
+* Amlogic S905, S905X, S905W, S905D and S912. The [official EmuELEC releases](https://github.com/EmuELEC/EmuELEC/releases) have images for some of them.
+* Chips from other makers, such as Rockchip and Allwinner. This includes the Odroid Go Advance and GameForce handhelds.
 
-Also note that if you are purchasing a device to run EmuELEC we recommend **not** to get a S912 variant(poor driver support and it will be removed in v4.0) and we **HIGHLY** recommend you get a device with at least 2GB of RAM (1GB of ram will give you a lot of issues). For more details, you can also watch this [EmuELEC Buying Guide](https://www.youtube.com/watch?v=ebdoKgUdUfg).
+## Before you buy a box
+* Get at least 2 GB of RAM. 1 GB causes problems with many emulators.
+* Cheap boxes often use the same name for models with different chips, and some report more RAM than they have. Check the real chip and RAM.
+* Some boxes have a locked bootloader and cannot start from a card or USB drive.
 
-**There are no plans to expand to other SOCS at the moment.** But there is an unofficial version of [Neo-EmuELEC-H3](https://github.com/asakous/Neo-EmuELEC-H3) for H3 devices, but we do not offer technical support for it.
-
-
-# SPECIAL NOTE: 
-
-# EmuELEC is NOT in favor of companies that break licenses and violate copyright laws, we provide no support for these companies, for this reason **WE DO NOT SUPPORT PRE-MADE IMAGES! any image that comes with roms, pre-configured or is shiped pre-installed with any device is considered a pre-made image, in other words we only give support for images you download and you personally install from this github repo!** 
-
-# Examples of devices that are not supported:
-* Super Console X (all versions)
-* Gamestick (all versions)
-* Kinhank
-* Retrostation (all versions)
-* Powkiddy (all versions)
-* Anbernic (all versions)
-* Most OGA Clones (RGB10, RK2020, RG351P, etc)
+## No pre-made images with games
+EmuELEC is free. Cards, images or boxes sold with EmuELEC and games are not supported here.

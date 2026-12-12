@@ -1,4 +1,4 @@
-Este información, esta basada en la información de **Andrew Grzybowski** de la wiki en ingles: https://github.com/EmuELEC/EmuELEC/wiki/DOSBox-Configuration-for-Individual-Games
+Este información, esta basada en la información de **Andrew Grzybowski** de la wiki en ingles: https://github.com/josemarprete/EmuELEC-amlogic-no/wiki/DOSBox-Configuration-for-Individual-Games
 
 ## En esta wiki se proporcionara ajustes de configuración para DOSBox
 * Cada juego tendrá su propia configuración (dosbox-SDL2.conf) y su propio mapeo para el mando (example.map)

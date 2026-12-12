@@ -238,6 +238,6 @@ You would then place the files and create 4 `emuelecroms` mark files like the fo
 4. I've set up everything but only one drive is used, and it is its whole `roms` folder that's used
     - Make sure you're using **>= v4.6 stable**, anything older does not have this per-system feature, 4.6-TEST is one such older version.
 
-[wiki ext]: https://github.com/EmuELEC/EmuELEC/wiki/ROMS-on-external-USB-media
-[system name]: https://github.com/EmuELEC/EmuELEC/wiki/Supported-Platforms-And--Correct-Rom-Path
+[wiki ext]: https://github.com/josemarprete/EmuELEC-amlogic-no/wiki/ROMS-on-external-USB-media
+[system name]: https://github.com/josemarprete/EmuELEC-amlogic-no/wiki/Supported-Platforms-And--Correct-Rom-Path
 [eemount]: https://github.com/7Ji/eemount

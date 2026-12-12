@@ -1,3 +1,5 @@
+> **Fork no oficial:** esta página viene de la wiki oficial de EmuELEC y describe sus imágenes. Las imágenes de este fork tienen otros nombres y están en [releases](https://github.com/josemarprete/EmuELEC-amlogic-no/releases). Sigue la guía [How to install](How-to-Install) (en inglés). No uses la actualización integrada: descarga las versiones oficiales.
+
 EmuELEC **solamente** funciona en dispositivos Amlogic S905, S912, S905x2, S905x3, S922x, A311D y GameForce y Odroid Go Advance.
 
 Tambien pueden ver un video en españols aqui: https://www.youtube.com/watch?v=EcrtBBQoq-Q
@@ -44,7 +46,7 @@ También puedes intentar buscar tu dispositivo en esta lista: https://pastebin.c
 
 Ahora que ya sabes cuál es tu DTB cópialo a la raíz de tu tarjeta SD y renómbralo a `dtb.img` sobrescribiendo el que ya existe (en caso de que exista). 
 
-4. **OPCIONAL**  Desde EmuELEC 4.2 se permite decidir el tipo de formato que tenga la partición EEROMS (Partición donde se aloja las roms), para mas información: https://github.com/EmuELEC/EmuELEC/wiki/Seleccion-de-sistemas-de-ficheros-para-EEROMS
+4. **OPCIONAL**  Desde EmuELEC 4.2 se permite decidir el tipo de formato que tenga la partición EEROMS (Partición donde se aloja las roms), para mas información: https://github.com/josemarprete/EmuELEC-amlogic-no/wiki/Seleccion-de-sistemas-de-ficheros-para-EEROMS
 
 5. Introduce tu tarjeta SD al dispositivo, si es la primera vez que ejecutas EmuELEC es necesario que presiones el botón de “reset” antes de encender tu dispositivo, (algunas veces llamado recovery) que en muchos casos se encuentra por la parte de abajo. Utiliza un palillo, presiona el botón y conecta el dispositivo a la fuente de alimentación. 
 6. Esperamos un poco a que se expandan las particiones, el dispositivo se reiniciará y si todo salió bien, verás el video de introducción seguido por una pantalla que te dejará configurar tu control (mando/gamepad). 
@@ -60,9 +62,9 @@ Cuando el tvbox se queda con la pantalla en negro, suele pasar por que hemos met
 
 Puede ser que hayas metido el DTB incorrecto, porque el vendedor te ha vendido el TvBOX con la RAM falseada o con un procesador diferente al indicado en el anuncio de compra. A continuación, os dejaremos dos tutoriales para comprobar ambas cosas.
 
-**Comprobación procesador:** https://github.com/EmuELEC/EmuELEC/wiki/Comprobaci%C3%B3n-Procesador
+**Comprobación procesador:** https://github.com/josemarprete/EmuELEC-amlogic-no/wiki/Comprobaci%C3%B3n-Procesador
 
-**Comprobación RAM:** https://github.com/EmuELEC/EmuELEC/wiki/Comprobar-Ram-Tvbox
+**Comprobación RAM:** https://github.com/josemarprete/EmuELEC-amlogic-no/wiki/Comprobar-Ram-Tvbox
 
 3. ¿DTB mal renombrado?
 

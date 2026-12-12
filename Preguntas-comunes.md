@@ -1,16 +1,16 @@
 # Preguntas y respuestas comunes
 
 ## ¿En que dispositivos funciona Emuelec?
-Aqui indicamos los dispositivos que soporta EmuELEC: https://github.com/EmuELEC/EmuELEC/wiki/Dispositivos-soportados
+Aqui indicamos los dispositivos que soporta EmuELEC: https://github.com/josemarprete/EmuELEC-amlogic-no/wiki/Dispositivos-soportados
 
 ## ¿Cómo se instala?
-Aqui tienes una [pequeña guia de como instalarlo.](https://github.com/EmuELEC/EmuELEC/wiki/%C2%BFC%C3%B3mo-instalar%3F)
+Aqui tienes una [pequeña guia de como instalarlo.](https://github.com/josemarprete/EmuELEC-amlogic-no/wiki/Instalaci%C3%B3n-y-Actualizaciones)
 
 ## ¿Cómo puedo usar roms desde un medio externo?
-[Aqui](https://github.com/EmuELEC/EmuELEC/wiki/Roms-en-Dispositivos-USB)
+[Aqui](https://github.com/josemarprete/EmuELEC-amlogic-no/wiki/Roms-en-Dispositivos-USB)
 
 ## ¿Qué emuladores o plataformas soporta?
-[Aqui](https://github.com/EmuELEC/EmuELEC/wiki/Plataformas-soportadas-y-su-correcto-directorio-de-ROMS) Eso si, respeta el nombre de las "ROM Path", o de lo contrario, no se mostraran los juegos en el menu principal.
+[Aqui](https://github.com/josemarprete/EmuELEC-amlogic-no/wiki/Plataformas-soportadas-y-su-correcto-directorio-de-ROMS) Eso si, respeta el nombre de las "ROM Path", o de lo contrario, no se mostraran los juegos en el menu principal.
 
 ## ¿Cómo puedo cambiar de resolución, ya que mi televisión se queda en negro y no da imagen?
 Este problema, tiene fácil solución, desde el menú de EmuElec, desde EmulaStation. Pero si tiene un monitor, tv CRT u otro dispositivo que necesite configurarse antes de arrancar. Tendrás que hacer lo siguiente: En la raíz de la tarjeta o SD o Pendrive, en la partición EmuELEC. Tendrás que crear un fichero llamado "EE_VIDEO_MODE" y dentro de este, puedes agregar su resolución. Por ejemplo, si estuvieras utilizando una televisión CRT, tendrías que añadir "576cvbs" o "480cvbs". Entonces guardamos los cambios y reiniciamos. Ahora el sistema, tendría que iniciar con los parámetros especificados en el fichero.
@@ -18,7 +18,7 @@ Este problema, tiene fácil solución, desde el menú de EmuElec, desde EmulaSta
 **Aviso:** Tenga en cuenta que, si cambia de HDMI a CVBS tendrás que cambiar la entrada de su televisor, para que coincida con la configuración que estas utilizando. También asegúrate que el televisor sea compatible con esta resolución.
 
 ## ¿Cómo scrapeo las Roms?
-La respuesta [aqui](https://github.com/EmuELEC/EmuELEC/wiki/How-to-Scrape-Roms). (En Ingles)
+La respuesta [aqui](https://github.com/josemarprete/EmuELEC-amlogic-no/wiki/How-to-Scrape-Roms). (En Ingles)
 
 ## ¿Cómo añado videos e imágenes locales a mis ROMS?
 Las imágenes y los videos deben ubicarse en la carpeta en la misma carpeta que la ROM y con el mismo nombre, pero poniéndole al final del nombre "-image" para las imágenes o "-video" para los videos. Así que tomando como ejemplo un juego de snes (En este caso el SuperMario):
@@ -46,10 +46,10 @@ Sino obtienes ninguna advertencia referente a las BIOS al iniciar un juego, es p
 El usuario es "root" y la contraseña es "emuelec". Tambien puedes usar aplicaciones como "WinSCP" o "Filezilla", para introducir ROMS a su dispositivo.
 
 ## ¿Bluetooth? 
-La respuesta la tienes [aquí](https://github.com/EmuELEC/EmuELEC/wiki/Bluetooth-(Espa%C3%B1ol))
+La respuesta la tienes [aquí](https://github.com/josemarprete/EmuELEC-amlogic-no/wiki/Bluetooth-(Espa%C3%B1ol))
 
 ## Tengo un mando de PS3, pero no me funciona ¿Que puedo hacer?
-Léete esta [guía](https://github.com/EmuELEC/EmuELEC/wiki/Usando-Mandos-de-PS3-mediante-Bluetooth)
+Léete esta [guía](https://github.com/josemarprete/EmuELEC-amlogic-no/wiki/Usando-Mandos-de-PS3-mediante-Bluetooth)
 
 ## No tengo sonido en la version independiente de PPSSPP
 Para solventarlo, tienes que ir al menu de PPSPP y en la seccion de audio, desactivar la opcion "Switch on new audio device"
@@ -66,7 +66,7 @@ echo 1 > /sys/module/am_vecm/parameters/sdr_mode
 Reinicie y el HDR debería estas deshabilitado, si esto no corrigió el problema intenta cambiar el 0 por 1 o 2 hasta encontrar la combinación que funcione en su televisor.
 
 ## ¿Como puedo jugar con OpenBOR?
-La respuesta, la tienes [aquí](https://github.com/EmuELEC/EmuELEC/wiki/OpenBOR-(Espa%C3%B1ol))
+La respuesta, la tienes [aquí](https://github.com/josemarprete/EmuELEC-amlogic-no/wiki/OpenBOR-(Espa%C3%B1ol))
 
 ## EmuELEC se me ve verde ¿Como lo puedo solucionar?
 En algunos dispositivos, por algún problema de incompatibilidad se visualiza de color verde EmuELEC. Para solventarlo:
@@ -81,7 +81,7 @@ El bluetooth, puede que no te funcione por algunos de estos dos motivos:
 2. Que el Bluetooth este apagado, en las ultima versiones de EmuELEC, podemos encenderlo o apagarlo cuando deseemos. Por lo que puede que le hayas desactivado sin querer. Para comprobarlo, nos vamos a los **Ajustes de EmulationStation-> EmuELEC Setting -> Enable Bluetooth**. Si esta activo esta encendido, sino apagado. Si sigue sin funcionar, seguramente tu bluetooth no se compatible con EmuELEC.
 
 ## ¿Que versión uso en mi OGA Clon (RK2020, RGB10 o RG351P) o en mi TVBox con EmuELEC modificado (SuperConsole)?
-Como comentamos [aquí](https://github.com/EmuELEC/EmuELEC/wiki/Preguntas-comunes#en-que-dispositivos-funciona-emuelec). **No ofrecemos soporte a estos dispositivos.** Ya que **incumplen las licencias y las leyes de derechos de autor**, al venderse con roms y bios preinstaladas. Por lo que sinos solicitas soporte para estos dispositivos, se le negara.
+Como comentamos [aquí](https://github.com/josemarprete/EmuELEC-amlogic-no/wiki/Preguntas-comunes#en-que-dispositivos-funciona-emuelec). **No ofrecemos soporte a estos dispositivos.** Ya que **incumplen las licencias y las leyes de derechos de autor**, al venderse con roms y bios preinstaladas. Por lo que sinos solicitas soporte para estos dispositivos, se le negara.
 
 ## ¿Donde puedo encontrar EmuELEC preconfigurado con roms y bios?
 Nosotros no damos soporte a este tipo de imagenes ni la recomendamos, ya que ofrece contenido con derechos de autor y tambien nosotros no sabemos que modifica el creador de estas imagenes, por lo que si tienes un fallo no sabriamos si es error de EmuELEC o por una modificacion que haya realizado el creador de la imagen. Por lo tanto, si usas una imagen preconfigurada y nos solicitas ayuda para solventar un problema de esta imagen, se le negara.

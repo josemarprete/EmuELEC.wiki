@@ -1,3 +1,5 @@
+> **Fork no oficial:** esta página viene de la wiki oficial de EmuELEC y describe sus imágenes. Las imágenes de este fork tienen otros nombres y están en [releases](https://github.com/josemarprete/EmuELEC-amlogic-no/releases). Sigue la guía [How to install](How-to-Install) (en inglés) y la lista de [dispositivos probados](Supported-Devices).
+
 Casi cualquier Amlogic S905, S905x2, S905x3, S922x / A311D y sus variantes incluyendo:
 
 S905/S905x/etc

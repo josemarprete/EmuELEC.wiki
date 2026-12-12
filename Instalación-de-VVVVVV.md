@@ -1,4 +1,4 @@
-**Agradecimientos al usuario Sylvia van Os**, ya que esta guía [se basa en la suya.](https://github.com/EmuELEC/EmuELEC/wiki/VVVVVV)
+**Agradecimientos al usuario Sylvia van Os**, ya que esta guía [se basa en la suya.](https://github.com/josemarprete/EmuELEC-amlogic-no/wiki/VVVVVV)
 
 Para que el port de **VVVVV** funcione en EmuELEC, tenemos que seguir una serie de pasos.
 

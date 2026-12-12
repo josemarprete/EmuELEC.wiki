@@ -1,140 +1,125 @@
-You can also check out this how to install video: https://youtu.be/5WfC_pNIBE4
-
-First, make sure you read the [Supported Devices](https://github.com/EmuELEC/EmuELEC/wiki/Supported-Devices) page. For the moment EmuELEC **only** works on Amlogic devices, S905, S905x2, S905x3, S922x, A311D, Odroid-GO Advance, Odroid-GO Super
-
-This is a very quick and rough guide to get you started.
+**English** | [Português (Brasil)](Instalação-PT-BR)
 
 # How to install
 
-1. [Download](https://github.com/EmuELEC/EmuELEC/releases) the image that corresponds to your device, if there is no image for your device, try one of the generic versions
-* EmuELEC-Amlogic.aarch64-x.x.x-generic.img.gz is for S905 (and variants, S905x, S905y, S905w, etc)
-* EmuELEC-Amlogic-ng.aarch64-x.x.x-generic.img.gz is for S905x2,S905x3,S922x/A311D (notice the `ng` in the name)  
-* EmuELEC-OdroidGoAdvance.aarch64-x.x.x-odroidgo2.img.gz is for Odroid-GO Advance and Odroid-GO Super  
-* EmuELEC-GameForce.aarch64-x.x.x-chi.img.gz is for GameForce Chi
+Check first that your box has a [supported chip](Supported-Devices).
 
-* EmuELEC-Amlogic-ng.aarch64-x.x.x-LePotato.img.gz is for LePotato
-* EmuELEC-Amlogic-ng.aarch64-x.x.x-LeFrite.img.gz is for LeFrite
-* EmuELEC-Amlogic-ng.aarch64-x.x.x-Odroid_N2.img.gz is for Odroid N2
-* EmuELEC-Amlogic-ng.aarch64-x.x.x-Odroid_N2L.img.gz is for Odroid N2L
-* EmuELEC-Amlogic-ng.aarch64-x.x.x-Odroid_C4.img.gz is for Odroid C4
-* EmuELEC-Amlogic-ng.aarch64-x.x.x-Odroid_HC4.img.gz is for Odroid HC4
-* EmuELEC-Amlogic-ng.aarch64-x.x.x-Radxa_Zero.img.gz is for Radxa Zero
+## 1. Download
+Get the image from the [releases page](https://github.com/josemarprete/EmuELEC-amlogic-no/releases):
 
-2. Use the fastest SD card you can find, it does make a difference! not all SD cards/USB drives are created equal this will impact how fast EmuELEC loads and performs when file read/write operations are done. Then use [Etcher](https://www.balena.io/etcher/) (or a similar program, like Win32DiskImager) to burn the image to the SD Card. A minimum SD card size of 8GB is recommended.
-
-3. (Skip to step 6 if using the Odroid-Go Advance or Super or Odroid N2(L)/(H)C4, LePotato, LaFrite, Radxa Zero) Once the image is written, **IMPORTANT - Only IF you are using a generic version:**, make sure you are using the correct DTB for your device, you can find them in the "device_trees" directory in the root of the SD card your just burned.
-
-DO NOT USE A DTB FROM AN OLDER VERSION OR FROM ANY OTHER DISTRO!
-
- Example of DTB files and platforms:
-
-| Amlogic | DTB |
+| Image | Use it for |
 | --- | --- |
-| S905 | p200/p201 |
-| S905X | p212 |
-| S905D | p230/p231 |
-| S905W | p281 |
-| S912 | q200/q201 |
-| S905X3 | sm1 |
-| S905X2 | g12a |
-| S922/A311D | g12b |
+| `Generic` | **TV boxes** |
+| `Khadas_VIM1S` | Khadas VIM1S |
+| `Khadas_VIM4` | Khadas VIM4 |
+| `Odroid_C4` | Odroid C4 |
+| `Odroid_N2` | Odroid N2 / N2+ |
+| `Radxa_Zero` | Radxa Zero |
+| `Radxa_Zero2` | Radxa Zero 2 |
+| `Alta` | Libre Computer Alta |
+| `Solitude` | Libre Computer Solitude |
 
-Note: You can find more information about the DTB that you need by running android and Terminal Emulator type: 
-`cat /proc/device-tree/amlogic-dt-id` It won't give you the exact DTB but you will get enough information to figure it out. Experiment with things like RAM size (1G/2G/3G/4G) and try a _gibt variant if your box has a gigabit NIC.
+## 2. Write the image
+Use a fast SD card or USB drive of at least 8 GB. Write the `.img.gz` file with [Raspberry Pi Imager](https://www.raspberrypi.com/software/) or a similar program. This erases the card or drive.
 
-Now that you already know which file is the correct dtb for your device copy it to the root of the SD card and rename it to `dtb.img`.
+## 3. Choose the device tree (`Generic` image only)
+Skip this step if you use the image of a specific board.
 
-4. **THIS IS A VERY IMPORTANT STEP!** Insert the SD card in your device, if this is the first time you will run EmuELEC on the device you need to press and hold the "reset" button during power on. Sometimes the reset button is hidden under the device or in the 3.5mm jack, you will need a toothpick or something similar. Press carefully until you feel a button click at the base of the 3.5mm jack while powering on the device. Pressing the reset button only has to be done once during the first boot of EmuELEC. Alternatively if your device has no reset button, you can boot into android and use an app called "Reboot to CoreELEC" (Or "[Reboot to LibreELEC](https://play.google.com/store/apps/details?id=me.thomastv.rebootupdate)") while the SD is inserted, this can also be done via terminal emulator, just type "reboot update"
-5. At this point you should see the EmuELEC loading screen. If you see a black screen then try another DTB and if your device shows a recovery menu or loads into Android then check that you have written the SDcard correctly and also check that the reset button was pressed when you powered on the device. 
-6. Wait for the partition expansion, the device will reboot and if there was no error you should be prompted to configure your game pad. 
+1. Open the `EMUELEC` partition on your computer.
+2. In the `device_trees` folder, find the file for your box. The start of the name is the chip family:
 
-NOTE: Sometimes the first boot after the partition expansion might be slow as the files are being prepared, this depends on many factors so you might not even notice it. 
+| Chip | Files starting with |
+| --- | --- |
+| S905X2 / S905Y2 | `g12a_` |
+| S922X / A311D | `g12b_` |
+| S905X3 / S905D3 | `sm1_` |
+| S905X4 | `sc2_` |
+| S905Y4 / S905W2 | `s4_` |
+| S928X | `s5_` |
+| A311D2 | `t7_` |
 
-You can also read this post on the CoreELEC forum for alternative instructions. https://discourse.coreelec.org/t/how-to-install-coreelec/677
+3. Match the **real** amount of RAM (`2g`, `4g`). If your box has gigabit Ethernet and there is a `1gbit` file, use that one. If there is a file with the name of your box, use it.
+4. Copy the file to the root of the partition and rename it to `dtb.img`.
 
-# Running games
+Windows may hide file extensions and turn the name into `dtb.img.img`. Turn on **File name extensions** in File Explorer to check.
 
-Please copy your game ROM files and media for ports such as Doom, Quake, XRick etc to the correct locations as shown in [Supported Platforms And Correct Rom Path](https://github.com/EmuELEC/EmuELEC/wiki/Supported-Platforms-And--Correct-Rom-Path). Note that ports will often require copyrighted media to function and these are not distributed with EmuELEC, you must transfer these from your own copy of the game (e.g. Doom WAD files).
+**Do not use a device tree from another version or another distribution.**
 
-# s912/Pandora
+If you don't know your chip, run this in a terminal app on Android: `cat /proc/device-tree/amlogic-dt-id`
 
-While s912 still works on v3.9 and lower, no support will be given, it is highly recommended to NOT use EmuELEC on s912. 
+## 4. First boot
+1. Put the card or drive in the box.
+2. The first time, the box has to be told to start from it. Hold the **reset** button while you connect the power. It is often hidden inside the AV jack or under the box, so use a toothpick. If there is no button, use an Android app such as Reboot to LibreELEC, or run `reboot update` in a terminal app.
+3. Wait while the system resizes itself and restarts. This can take several minutes on slow cards.
+4. Set up your controller when asked.
 
-# Current listing of dtbs in the device_trees folder (EmuELEC 4.8)
+**Black screen?** Try another device tree file. **Android starts instead?** Check that the image was written correctly and that the reset button was pressed.
 
-* g12a_s905x2_2g.dtb
-* g12a_s905x2_2g_1gbit.dtb
-* g12a_s905x2_4g.dtb
-* g12a_s905x2_4g_1gbit.dtb
-* g12a_s905x2_beelink_gt1_mini.dtb
-* g12a_s905x2_beelink_gt_mini_a.dtb
-* g12a_s905y2_2g.dtb
-* g12a_s905y2_4g.dtb
-* g12a_s905y2_radxa_zero.dtb
-* g12b_a311d_khadas_vim3.dtb
-* g12b_a311d_radxa_zero2.dtb
-* g12b_bananapi_m2s.dtb
-* g12b_s922x_beelink_gs_king_x.dtb
-* g12b_s922x_beelink_gt_king.dtb
-* g12b_s922x_minix_u22xj.dtb
-* g12b_s922x_minix_u22xj_max.dtb
-* g12b_s922x_minix_u22xj_max_rev_a.dtb
-* g12b_s922x_odroid_n2.dtb
-* g12b_s922x_odroid_n2_joystick.dtb
-* g12b_s922x_odroid_n2l.dtb
-* g12b_s922x_odroid_n2l_joystick.dtb
-* g12b_s922x_odroid_n2plus_joystick.dtb
-* g12b_s922x_ugoos_am6.dtb
-* g12b_s922x_ugoos_am6b.dtb
-* g12b_s922x_x88_king_rev_a.dtb
-* g12b_s922z_amazon_2nd_gen_cube.dtb
-* gxl_p212_1g.dtb
-* gxl_p212_1g_g9sx.dtb
-* gxl_p212_1g_slowemmc.dtb
-* gxl_p212_2g.dtb
-* gxl_p212_2g_g9sx.dtb
-* gxl_p212_2g_kvim.dtb
-* gxl_p212_2g_slowemmc.dtb
-* gxl_p212_3g.dtb
-* gxl_p212_lepotato.dtb
-* gxl_p230_2g.dtb
-* gxl_p230_k1_pro.dtb
-* gxl_p230_k1_pro_ser.dtb
-* gxl_p230_k2_pro_100mbit.dtb
-* gxl_p231_1g.dtb
-* gxl_p231_1g_dm14.dtb
-* gxl_p231_1g_dvb.dtb
-* gxl_p231_1g_dvb_ser.dtb
-* gxl_p231_1g_m8s_dvb-s2.dtb
-* gxl_p231_1g_m8s_dvb.dtb
-* gxl_p231_2g.dtb
-* gxl_p231_2g_dvb.dtb
-* gxl_p231_2g_dvb_ser.dtb
-* gxl_p231_c300.dtb
-* gxl_p241_1g.dtb
-* gxl_p241_1g_lafrite.dtb
-* gxl_p241_v2-1g.dtb
-* gxl_p281_1g.dtb
-* gxl_p281_1g_a95xr2.dtb
-* gxl_p281_2g.dtb
-* gxl_p281_2g_a95xr2.dtb
-* sc2_s905x4_2g.dtb
-* sc2_s905x4_2g_1gbit.dtb
-* sc2_s905x4_4g.dtb
-* sc2_s905x4_4g_1gbit.dtb
-* sc2_s905x4_buzztv_u5_4g_1gbit.dtb
-* sc2_s905x4_buzztv_x5.dtb
-* sc2_s905x4_ugoos_am7.dtb
-* sc2_s905x4_ugoos_x4.dtb
-* sm1_s905d3_khadas_vim3l.dtb
-* sm1_s905x3_2g.dtb
-* sm1_s905x3_2g_1gbit.dtb
-* sm1_s905x3_4g.dtb
-* sm1_s905x3_4g_1gbit.dtb
-* sm1_s905x3_bananapi_m2pro.dtb
-* sm1_s905x3_bananapi_m5.dtb
-* sm1_s905x3_beelink_gt1mini2.dtb
-* sm1_s905x3_odroid_c4.dtb
-* sm1_s905x3_odroid_c4_joystick.dtb
-* sm1_s905x3_odroid_hc4.dtb
+## 5. Add your games
+Copy your games to the folder of each system on the `EEROMS` partition. See [supported platforms and folders](Supported-Platforms-And--Correct-Rom-Path) and [BIOS files](Bios). Systems with an empty folder stay hidden.
 
+`EEROMS` is formatted as exFAT. To use another filesystem, create a file named `ee_fstype` on the `EMUELEC` partition **before the first boot**, containing `vfat`, `ntfs`, `ext4`, `exfat`, or `no` for no separate partition.
+
+## Device tree files in the Generic image
+
+* `g12a_s905x2_2g.dtb`
+* `g12a_s905x2_2g_1gbit.dtb`
+* `g12a_s905x2_4g.dtb`
+* `g12a_s905x2_4g_1gbit.dtb`
+* `g12a_s905x2_beelink_gt1_mini.dtb`
+* `g12a_s905x2_beelink_gt_mini_a.dtb`
+* `g12a_s905y2_2g.dtb`
+* `g12a_s905y2_4g.dtb`
+* `g12a_s905y2_radxa_zero.dtb`
+* `g12b_a311d_khadas_vim3.dtb`
+* `g12b_a311d_libre_computer_alta.dtb`
+* `g12b_a311d_radxa_zero2.dtb`
+* `g12b_bananapi_m2s.dtb`
+* `g12b_s922x_beelink_gs_king_x.dtb`
+* `g12b_s922x_beelink_gs_king_x_rev_a.dtb`
+* `g12b_s922x_beelink_gt_king.dtb`
+* `g12b_s922x_beelink_gt_king_rev_a.dtb`
+* `g12b_s922x_minix_u22xj.dtb`
+* `g12b_s922x_minix_u22xj_max.dtb`
+* `g12b_s922x_minix_u22xj_max_rev_a.dtb`
+* `g12b_s922x_odroid_n2.dtb`
+* `g12b_s922x_odroid_n2plus.dtb`
+* `g12b_s922x_odroid_n2plus_rev_c.dtb`
+* `g12b_s922x_ugoos_am6.dtb`
+* `g12b_s922x_ugoos_am6_rev_a_2g.dtb`
+* `g12b_s922x_ugoos_am6_rev_a_4g.dtb`
+* `g12b_s922x_ugoos_am6b.dtb`
+* `g12b_s922x_ugoos_am6b_rev_a_2g.dtb`
+* `g12b_s922x_ugoos_am6b_rev_a_4g.dtb`
+* `s4_s905w2_2g.dtb`
+* `s4_s905w2_4g.dtb`
+* `s4_s905y4_2g.dtb`
+* `s4_s905y4_4g.dtb`
+* `s4_s905y4_buzztv_hd5.dtb`
+* `s4_s905y4_khadas_vim1s.dtb`
+* `s5_s928x_minix_u8k_ultra.dtb`
+* `s5_s928x_tencent_aurora_5x.dtb`
+* `s5_s928x_ugoos_am8.dtb`
+* `s5_s928x_ugoos_sk1_8g.dtb`
+* `s5_s928x_x96_x10.dtb`
+* `sc2_s905x4_2g.dtb`
+* `sc2_s905x4_2g_1gbit.dtb`
+* `sc2_s905x4_4g.dtb`
+* `sc2_s905x4_4g_1gbit.dtb`
+* `sc2_s905x4_buzztv_u5_4g_1gbit.dtb`
+* `sc2_s905x4_buzztv_x5.dtb`
+* `sc2_s905x4_sei_smb_280.dtb`
+* `sc2_s905x4_ugoos_am7.dtb`
+* `sc2_s905x4_ugoos_x4.dtb`
+* `sm1_s905d3_khadas_vim3l.dtb`
+* `sm1_s905d3_libre_computer_solitude.dtb`
+* `sm1_s905x3_2g.dtb`
+* `sm1_s905x3_2g_1gbit.dtb`
+* `sm1_s905x3_4g.dtb`
+* `sm1_s905x3_4g_1gbit.dtb`
+* `sm1_s905x3_bananapi_m2pro.dtb`
+* `sm1_s905x3_bananapi_m5.dtb`
+* `sm1_s905x3_beelink_gt1mini2.dtb`
+* `sm1_s905x3_odroid_c4.dtb`
+* `t7_a311d2_beelink_gt_king_ii.dtb`
+* `t7_a311d2_khadas_vim4.dtb`
